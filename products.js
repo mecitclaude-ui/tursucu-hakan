@@ -5,15 +5,17 @@ const products = [
   "size": "3 kg",
   "price": 110000,
   "cat": 1,
-  "img": "urun/5.jpg"
+  "img": "urun/5.jpg",
+  "revision": 1
  },
  {
   "id": 9,
   "name": "Kornişon Turşusu",
   "size": "1 L",
-  "price": 29999,
   "cat": 1,
-  "img": "urun/9.jpg"
+  "price": 29998,
+  "img": "urun/9.jpg",
+  "revision": 2
  },
  {
   "id": 10,
@@ -21,7 +23,8 @@ const products = [
   "size": "1 L",
   "price": 24999,
   "cat": 1,
-  "img": "urun/10.jpg"
+  "img": "urun/10.jpg",
+  "revision": 1
  },
  {
   "id": 3,
@@ -29,7 +32,8 @@ const products = [
   "size": "1 L",
   "price": 34999,
   "cat": 1,
-  "img": "urun/3.jpg"
+  "img": "urun/3.jpg",
+  "revision": 1
  },
  {
   "id": 18,
@@ -37,7 +41,8 @@ const products = [
   "size": "1 L",
   "price": 34999,
   "cat": 1,
-  "img": "urun/18.jpg"
+  "img": "urun/18.jpg",
+  "revision": 1
  },
  {
   "id": 12,
@@ -45,7 +50,8 @@ const products = [
   "size": "1 L",
   "price": 24999,
   "cat": 1,
-  "img": "urun/12.jpg"
+  "img": "urun/12.jpg",
+  "revision": 1
  },
  {
   "id": 15,
@@ -53,7 +59,8 @@ const products = [
   "size": "1 L",
   "price": 34999,
   "cat": 1,
-  "img": "urun/15.jpg"
+  "img": "urun/15.jpg",
+  "revision": 1
  },
  {
   "id": 2,
@@ -61,7 +68,8 @@ const products = [
   "size": "1 L",
   "price": 29999,
   "cat": 1,
-  "img": "urun/2.jpg"
+  "img": "urun/2.jpg",
+  "revision": 1
  },
  {
   "id": 0,
@@ -69,7 +77,8 @@ const products = [
   "size": "3 L",
   "price": 84999,
   "cat": 1,
-  "img": "urun/0.jpg"
+  "img": "urun/0.jpg",
+  "revision": 1
  },
  {
   "id": 1,
@@ -77,7 +86,8 @@ const products = [
   "size": "3 L",
   "price": 74999,
   "cat": 1,
-  "img": "urun/1.jpg"
+  "img": "urun/1.jpg",
+  "revision": 1
  },
  {
   "id": 4,
@@ -85,7 +95,8 @@ const products = [
   "size": "1 kg",
   "price": 27499,
   "cat": 4,
-  "img": "urun/4.jpg"
+  "img": "urun/4.jpg",
+  "revision": 1
  },
  {
   "id": 6,
@@ -93,7 +104,8 @@ const products = [
   "size": "2,9 kg",
   "price": 59999,
   "cat": 1,
-  "img": "urun/6.jpg"
+  "img": "urun/6.jpg",
+  "revision": 1
  },
  {
   "id": 7,
@@ -101,7 +113,8 @@ const products = [
   "size": "1 kg",
   "price": 25000,
   "cat": 2,
-  "img": "urun/7.jpg"
+  "img": "urun/7.jpg",
+  "revision": 1
  },
  {
   "id": 8,
@@ -109,7 +122,8 @@ const products = [
   "size": "1 L",
   "price": 14999,
   "cat": 5,
-  "img": "urun/8.jpg"
+  "img": "urun/8.jpg",
+  "revision": 1
  },
  {
   "id": 11,
@@ -117,7 +131,8 @@ const products = [
   "size": "1 L",
   "price": 34999,
   "cat": 1,
-  "img": "urun/11.jpg"
+  "img": "urun/11.jpg",
+  "revision": 1
  },
  {
   "id": 13,
@@ -125,7 +140,8 @@ const products = [
   "size": "1 L",
   "price": 24999,
   "cat": 1,
-  "img": "urun/13.jpg"
+  "img": "urun/13.jpg",
+  "revision": 1
  },
  {
   "id": 14,
@@ -133,7 +149,8 @@ const products = [
   "size": "1 L",
   "price": 24999,
   "cat": 1,
-  "img": "urun/14.jpg"
+  "img": "urun/14.jpg",
+  "revision": 1
  },
  {
   "id": 16,
@@ -141,7 +158,8 @@ const products = [
   "size": "1 L",
   "price": 24999,
   "cat": 1,
-  "img": "urun/16.jpg"
+  "img": "urun/16.jpg",
+  "revision": 1
  },
  {
   "id": 17,
@@ -149,7 +167,8 @@ const products = [
   "size": "1 L",
   "price": 24999,
   "cat": 1,
-  "img": "urun/17.jpg"
+  "img": "urun/17.jpg",
+  "revision": 1
  },
  {
   "id": 19,
@@ -157,7 +176,8 @@ const products = [
   "size": "5 L",
   "price": 74999,
   "cat": 1,
-  "img": "urun/19.jpg"
+  "img": "urun/19.jpg",
+  "revision": 1
  },
  {
   "id": 20,
@@ -165,7 +185,8 @@ const products = [
   "size": "1 kg",
   "price": 25000,
   "cat": 2,
-  "img": "urun/20.jpg"
+  "img": "urun/20.jpg",
+  "revision": 1
  },
  {
   "id": 21,
@@ -173,7 +194,8 @@ const products = [
   "size": "5 L",
   "price": 74999,
   "cat": 1,
-  "img": "urun/21.jpg"
+  "img": "urun/21.jpg",
+  "revision": 1
  },
  {
   "id": 22,
@@ -181,7 +203,8 @@ const products = [
   "size": "5 L",
   "price": 120000,
   "cat": 2,
-  "img": "urun/22.jpg"
+  "img": "urun/22.jpg",
+  "revision": 1
  },
  {
   "id": 23,
@@ -189,7 +212,8 @@ const products = [
   "size": "5 L",
   "price": 137500,
   "cat": 2,
-  "img": "urun/23.jpg"
+  "img": "urun/23.jpg",
+  "revision": 1
  },
  {
   "id": 24,
@@ -197,7 +221,8 @@ const products = [
   "size": "5 L",
   "price": 174999,
   "cat": 2,
-  "img": "urun/24.jpg"
+  "img": "urun/24.jpg",
+  "revision": 1
  },
  {
   "id": 25,
@@ -205,7 +230,8 @@ const products = [
   "size": "1 L",
   "price": 9999,
   "cat": 5,
-  "img": "urun/25.jpg"
+  "img": "urun/25.jpg",
+  "revision": 1
  },
  {
   "id": 26,
@@ -213,7 +239,8 @@ const products = [
   "size": "1 kg",
   "price": 70000,
   "cat": 2,
-  "img": "urun/26.jpg"
+  "img": "urun/26.jpg",
+  "revision": 1
  },
  {
   "id": 27,
@@ -221,7 +248,8 @@ const products = [
   "size": "1 kg",
   "price": 25000,
   "cat": 2,
-  "img": "urun/27.jpg"
+  "img": "urun/27.jpg",
+  "revision": 1
  },
  {
   "id": 28,
@@ -229,7 +257,8 @@ const products = [
   "size": "1 kg",
   "price": 31999,
   "cat": 7,
-  "img": "urun/28.jpg"
+  "img": "urun/28.jpg",
+  "revision": 1
  },
  {
   "id": 29,
@@ -237,7 +266,8 @@ const products = [
   "size": "1 kg",
   "price": 74999,
   "cat": 2,
-  "img": "urun/29.jpg"
+  "img": "urun/29.jpg",
+  "revision": 1
  },
  {
   "id": 30,
@@ -245,7 +275,8 @@ const products = [
   "size": "1 kg",
   "price": 64999,
   "cat": 2,
-  "img": "urun/30.jpg"
+  "img": "urun/30.jpg",
+  "revision": 1
  },
  {
   "id": 31,
@@ -253,7 +284,8 @@ const products = [
   "size": "1 kg",
   "price": 28000,
   "cat": 7,
-  "img": "urun/31.jpg"
+  "img": "urun/31.jpg",
+  "revision": 1
  },
  {
   "id": 32,
@@ -261,7 +293,8 @@ const products = [
   "size": "1 kg",
   "price": 74999,
   "cat": 2,
-  "img": "urun/32.jpg"
+  "img": "urun/32.jpg",
+  "revision": 1
  },
  {
   "id": 33,
@@ -269,7 +302,8 @@ const products = [
   "size": "1 kg",
   "price": 65000,
   "cat": 2,
-  "img": "urun/33.jpg"
+  "img": "urun/33.jpg",
+  "revision": 1
  },
  {
   "id": 34,
@@ -277,7 +311,8 @@ const products = [
   "size": "1 kg",
   "price": 54999,
   "cat": 2,
-  "img": "urun/34.jpg"
+  "img": "urun/34.jpg",
+  "revision": 1
  },
  {
   "id": 35,
@@ -285,7 +320,8 @@ const products = [
   "size": "1 kg",
   "price": 75000,
   "cat": 2,
-  "img": "urun/35.jpg"
+  "img": "urun/35.jpg",
+  "revision": 1
  },
  {
   "id": 36,
@@ -293,7 +329,8 @@ const products = [
   "size": "1 kg",
   "price": 48000,
   "cat": 3,
-  "img": "urun/36.jpg"
+  "img": "urun/36.jpg",
+  "revision": 1
  },
  {
   "id": 37,
@@ -301,7 +338,8 @@ const products = [
   "size": "1 kg",
   "price": 38000,
   "cat": 3,
-  "img": "urun/37.jpg"
+  "img": "urun/37.jpg",
+  "revision": 1
  },
  {
   "id": 38,
@@ -309,7 +347,8 @@ const products = [
   "size": "1 kg",
   "price": 85000,
   "cat": 3,
-  "img": "urun/38.jpg"
+  "img": "urun/38.jpg",
+  "revision": 1
  },
  {
   "id": 39,
@@ -317,7 +356,8 @@ const products = [
   "size": "1 kg",
   "price": 75000,
   "cat": 3,
-  "img": "urun/39.jpg"
+  "img": "urun/39.jpg",
+  "revision": 1
  },
  {
   "id": 40,
@@ -325,7 +365,8 @@ const products = [
   "size": "1 kg",
   "price": 49000,
   "cat": 3,
-  "img": "urun/40.jpg"
+  "img": "urun/40.jpg",
+  "revision": 1
  },
  {
   "id": 41,
@@ -333,7 +374,8 @@ const products = [
   "size": "1 kg",
   "price": 49500,
   "cat": 3,
-  "img": "urun/41.jpg"
+  "img": "urun/41.jpg",
+  "revision": 1
  },
  {
   "id": 42,
@@ -341,7 +383,8 @@ const products = [
   "size": "1 kg",
   "price": 49000,
   "cat": 3,
-  "img": "urun/42.jpg"
+  "img": "urun/42.jpg",
+  "revision": 1
  },
  {
   "id": 43,
@@ -349,7 +392,8 @@ const products = [
   "size": "1 ip (50 adet)",
   "price": 34999,
   "cat": 4,
-  "img": "urun/43.jpg"
+  "img": "urun/43.jpg",
+  "revision": 1
  },
  {
   "id": 44,
@@ -357,7 +401,8 @@ const products = [
   "size": "1 ip (50 adet)",
   "price": 34999,
   "cat": 4,
-  "img": "urun/44.jpg"
+  "img": "urun/44.jpg",
+  "revision": 1
  },
  {
   "id": 45,
@@ -365,7 +410,8 @@ const products = [
   "size": "1 ip (50 adet)",
   "price": 34999,
   "cat": 4,
-  "img": "urun/45.jpg"
+  "img": "urun/45.jpg",
+  "revision": 1
  },
  {
   "id": 46,
@@ -373,7 +419,8 @@ const products = [
   "size": "1 kg",
   "price": 174999,
   "cat": 4,
-  "img": "urun/46.jpg"
+  "img": "urun/46.jpg",
+  "revision": 1
  },
  {
   "id": 47,
@@ -381,7 +428,8 @@ const products = [
   "size": "1 kg",
   "price": 19999,
   "cat": 6,
-  "img": "urun/47.jpg"
+  "img": "urun/47.jpg",
+  "revision": 1
  },
  {
   "id": 48,
@@ -389,7 +437,8 @@ const products = [
   "size": "1 kg",
   "price": 24999,
   "cat": 6,
-  "img": "urun/48.jpg"
+  "img": "urun/48.jpg",
+  "revision": 1
  },
  {
   "id": 49,
@@ -397,7 +446,8 @@ const products = [
   "size": "1 kg",
   "price": 74999,
   "cat": 7,
-  "img": "urun/49.jpg"
+  "img": "urun/49.jpg",
+  "revision": 1
  },
  {
   "id": 50,
@@ -405,6 +455,7 @@ const products = [
   "size": "1 kg",
   "price": 79999,
   "cat": 7,
-  "img": "urun/50.jpg"
+  "img": "urun/50.jpg",
+  "revision": 1
  }
 ];
