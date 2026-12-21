@@ -1,4 +1,4 @@
-@font-face{font-family:Jakarta;src:url(/jakarta.ttf);font-weight:200 800;font-display:swap}
+@font-face{font-family:Jakarta;src:url(jakarta.ttf);font-weight:200 800;font-display:swap}
 :root{--g:#203d15;--brand:#457d26;--gold:#c5b61d;--line:#d5decb;--muted:#4f5f49}
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:#f6f8ed;color:var(--g);font:500 16px/1.5 Jakarta,sans-serif}
