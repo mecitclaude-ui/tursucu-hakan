@@ -1,0 +1,21 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="logo.png"><title>Ürünlerim • Turşucu Hakan</title><link href="panel.css" rel="stylesheet"></head>
+<body><header><img src="logo.png" alt="Turşucu Hakan"><nav><a href="./" target="_blank" rel="noopener">Siteyi aç</a><button id="account" hidden>Şifre</button><button id="exit" hidden>Çıkış</button></nav></header>
+<main>
+<form id="login" class="card" hidden><h1>Hoş geldiniz</h1><p>Ürünlerinizi düzenlemek için şifrenizi yazın.</p><label>Şifre<input name="password" type="password" autocomplete="current-password" required></label><button class="solid">Giriş yap</button></form>
+<form id="setup" class="card" hidden><h1>Şifrenizi belirleyin</h1><p>Panele bundan sonra bu şifreyle gireceksiniz. En az 12 karakter olsun ve kimseyle paylaşmayın.</p><label>GitHub anahtarı (bir kez, ajans girer)<input name="code" type="password" autocomplete="off" required></label><label>Yeni şifre<input name="next" type="password" minlength="12" maxlength="128" autocomplete="new-password" required></label><label>Aynı şifre, bir daha<input name="again" type="password" autocomplete="new-password" required></label><button class="solid">Şifreyi kaydet</button></form>
+<section id="inventory" hidden><div class="top"><div><h1>Ürünlerim</h1><p>Değiştirmek istediğiniz ürüne dokunun.</p></div><button class="solid" id="create">+ Yeni ürün ekle</button></div>
+<div class="filters"><input type="search" id="term" placeholder="Ürün ara" aria-label="Ürün ara"><select id="filter" aria-label="Kategori"></select></div><div id="rows"></div></section></main>
+<dialog id="edit"><form id="product" novalidate>
+<div class="head"><h2>Ürünü düzenle</h2><button type="button" class="close" aria-label="Kapat">×</button></div>
+<div class="body">
+<div class="photo"><div class="frame"><img id="preview" alt=""><canvas id="crop" width="600" height="600" hidden></canvas></div>
+<div class="photoTools"><b>Fotoğraf</b><label class="pick"><span id="pickText">Fotoğrafı değiştir</span><input id="image" type="file" accept="image/jpeg,image/png,image/webp"></label>
+<div id="adjust" hidden><label>Yakınlaştır<input id="zoom" type="range" min="1" max="3" step="0.01" value="1"></label><button type="button" id="turn">Döndür</button><p>Fotoğrafı parmağınızla kaydırarak ortalayın.</p></div></div></div>
+<label>Ürün adı<input name="name" required maxlength="100" placeholder="Örnek: Kornişon Turşusu"></label>
+<div class="pair"><label>Fiyat (TL)<input name="price" inputmode="decimal" required placeholder="249,90" autocomplete="off"><i id="shown"></i></label><label>Miktar<input name="size" maxlength="32" placeholder="Örnek: 1 kg" required></label></div>
+<label>Açıklama<textarea name="desc" rows="4" maxlength="600" placeholder="Ürünü birkaç cümleyle anlatın."></textarea><i id="left"></i></label>
+<label>Kategori<select name="cat"></select></label>
+</div>
+<div class="foot"><button type="button" class="cancel">Vazgeç</button><button class="solid">Kaydet</button></div></form></dialog>
+<dialog id="security"><form id="password"><div class="head"><h2>Şifre değiştir</h2><button type="button" class="close" aria-label="Kapat">×</button></div><div class="body"><label>Şimdiki şifre<input name="password" type="password" autocomplete="current-password" required></label><label>Yeni şifre (en az 12 karakter)<input type="password" name="next" minlength="12" maxlength="128" autocomplete="new-password" required></label><label>Yeni şifre, bir daha<input type="password" name="again" autocomplete="new-password" required></label></div><div class="foot"><button type="button" class="cancel">Vazgeç</button><button class="solid">Kaydet</button></div></form></dialog>
+<div id="status" role="status"></div><script src="depo.js"></script><script src="depo-baglanti.js"></script><script src="panel.js"></script></body></html>
