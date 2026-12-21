@@ -13,9 +13,9 @@ const products = [
   "name": "Kornişon Turşusu",
   "size": "1 L",
   "cat": 1,
-  "price": 29998,
+  "price": 29999,
   "img": "urun/9.jpg",
-  "revision": 2
+  "revision": 3
  },
  {
   "id": 10,
